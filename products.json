@@ -1,0 +1,74 @@
+[
+  {
+    "number": "01",
+    "category": "간편식",
+    "name": "비비고 왕교자 (1.05kg×2)",
+    "point": "찜·군만두로 간편하게, 든든한 한 끼",
+    "price": 18850,
+    "image": "images/01-bibigo-mandu.jpg",
+    "imageAlt": "비비고 왕교자 1.05kg 두 봉지 제품 사진",
+    "url": "https://link.coupang.com/a/jwRBCU2Oke",
+    "optionNote": null,
+    "keywords": ["만두", "비비고", "왕교자", "찜만두", "군만두"]
+  },
+  {
+    "number": "02",
+    "category": "간편식",
+    "name": "한우물 잡채볶음밥 (300g×7입)",
+    "point": "전자레인지 4분이면 완성, 잡채볶음밥",
+    "price": 15500,
+    "image": "images/02-hanwoomul-japchae.jpg",
+    "imageAlt": "한우물 잡채볶음밥 300g 7입 제품 사진",
+    "url": "https://link.coupang.com/a/jwVzjxE9qm",
+    "optionNote": null,
+    "keywords": ["볶음밥", "한우물", "잡채", "잡채볶음밥", "간편식"]
+  },
+  {
+    "number": "03",
+    "category": "간편식",
+    "name": "비비고 즉석국 10종 세트",
+    "point": "사골곰탕부터 부대찌개까지, 골라 먹는 재미",
+    "price": 33840,
+    "image": "images/03-bibigo-soup10.jpg",
+    "imageAlt": "비비고 즉석국 10종 세트 제품 사진",
+    "url": "https://link.coupang.com/a/jwVCCsFVeK",
+    "optionNote": null,
+    "keywords": ["즉석국", "비비고", "국물", "부대찌개", "사골곰탕", "설렁탕"]
+  },
+  {
+    "number": "04",
+    "category": "생활템",
+    "name": "코멧 사선컷팅 테이프 클리너 세트",
+    "point": "핸들부터 리필 7개까지, 먼지·머리카락 싹싹",
+    "price": 11990,
+    "image": "images/04-comet-roller.png",
+    "imageAlt": "코멧 사선컷팅 테이프 클리너와 교체용 테이프 제품 사진",
+    "url": "https://link.coupang.com/a/jwREHC5JgO",
+    "optionNote": null,
+    "keywords": ["테이프클리너", "돌돌이", "코멧", "먼지", "리필", "청소"]
+  },
+  {
+    "number": "05",
+    "category": "생활템",
+    "name": "마크곤잘레스 논슬립 옷걸이",
+    "point": "미끄럼 방지 패드로 옷이 흘러내리지 않게",
+    "price": 13900,
+    "image": "images/05-markg-hanger.jpg",
+    "imageAlt": "마크곤잘레스 논슬립 옷걸이 여러 개가 옷장 봉에 걸린 사진",
+    "url": "https://link.coupang.com/a/jwVGzZFbsi",
+    "optionNote": "20개/40개 옵션 선택",
+    "keywords": ["옷걸이", "논슬립", "마크곤잘레스", "옷장", "정리"]
+  },
+  {
+    "number": "06",
+    "category": "생활템",
+    "name": "뷔이위이 스프레이 밀대걸레 세트",
+    "point": "물 채우고 방아쇠만 누르면 끝, 극세사 패드 3장",
+    "price": 20060,
+    "image": "images/06-spray-mop.jpg",
+    "imageAlt": "뷔이위이 스프레이 밀대걸레와 극세사 패드 3장 제품 사진",
+    "url": "https://link.coupang.com/a/jwVJSUC6nY",
+    "optionNote": null,
+    "keywords": ["밀대걸레", "스프레이", "뷔이위이", "걸레", "청소", "극세사"]
+  }
+]
