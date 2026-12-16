@@ -931,6 +931,10 @@ a.product-card:focus-visible {
   color: var(--sage-strong);
 }
 
+.category-default {
+  color: #8a6b58;
+}
+
 .product-name {
   margin: 0;
   color: var(--ink);

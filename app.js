@@ -465,8 +465,7 @@
     els.searchInput = document.getElementById("searchInput");
     els.clearButton = document.getElementById("clearSearch");
     els.filterChips = document.querySelector(".filter-chips");
-    els.productGrid = document.getElementById("productGrid");
-    els.grid = els.productGrid;
+    els.grid = document.getElementById("productGrid");
     els.resultSummary = document.getElementById("resultSummary");
     els.emptyState = document.getElementById("emptyState");
     els.emptyMessage = document.getElementById("emptyMessage");
