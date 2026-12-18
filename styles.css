@@ -931,6 +931,14 @@ a.product-card:focus-visible {
   color: var(--sage-strong);
 }
 
+.category-kitchen {
+  color: #9a5b12;
+}
+
+.category-storage {
+  color: #3f6580;
+}
+
 .category-default {
   color: #8a6b58;
 }

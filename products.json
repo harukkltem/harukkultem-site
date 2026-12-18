@@ -142,5 +142,77 @@
     "url": "https://link.coupang.com/a/jxRwrmlEvQ",
     "optionNote": "1단 7구",
     "keywords": ["에그찜기", "계란찜기", "반숙란", "키친아트", "자취", "아침"]
+  },
+  {
+    "number": "13",
+    "category": "생활템",
+    "name": "홈플래닛 초음파 가습기 4L (RD210)",
+    "point": "위에서 바로 붓는 상부급수, 4L로 최대 16시간 가습",
+    "price": 23690,
+    "image": "images/13-homeplanet-humidifier.jpg",
+    "imageAlt": "홈플래닛 초음파 가습기 4L 흰색 제품 사진",
+    "url": "https://link.coupang.com/a/jzEb51qYfs",
+    "optionNote": "RD210 화이트 · 정가 49,500원",
+    "keywords": ["가습기", "초음파가습기", "홈플래닛", "겨울가습기", "4L"]
+  },
+  {
+    "number": "14",
+    "category": "생활템",
+    "name": "포첸 2단 쿼츠 히터 LM-FH700",
+    "point": "켜자마자 금방 따뜻, 400W·800W 2단 조절 석영관 히터",
+    "price": 11900,
+    "image": "images/14-pochen-quartz-heater.jpg",
+    "imageAlt": "포첸 2단 쿼츠 히터 LM-FH700 흰색 제품 사진",
+    "url": "https://link.coupang.com/a/jzEdoV55uC",
+    "optionNote": "LM-FH700 화이트 · 정가 29,800원",
+    "keywords": ["히터", "쿼츠히터", "석영관히터", "포첸", "발난로", "미니히터"]
+  },
+  {
+    "number": "15",
+    "category": "생활템",
+    "name": "한일의료기 탄소열선 고급 전기요 HL-D205(25) (중형 100×180cm)",
+    "point": "9단 온도조절·15시간 자동 꺼짐·세탁 가능한 탄소열선 전기요",
+    "price": 27900,
+    "image": "images/15-hanil-electric-blanket.jpg",
+    "imageAlt": "한일의료기 탄소열선 고급 전기요 북극곰 패턴 접힌 제품 사진",
+    "url": "https://link.coupang.com/a/jzEeEHoJgG",
+    "optionNote": "S 24,900원 / M 27,900원 / L 28,900원",
+    "keywords": ["전기요", "전기매트", "탄소열선", "한일의료기", "겨울침구"]
+  },
+  {
+    "number": "16",
+    "category": "주방템",
+    "name": "키친아트 뉴 티타늄 코팅 프라이팬 (28cm)",
+    "point": "계란이 미끄러질 만큼 안 눌어붙는 티타늄 코팅, 약 600g",
+    "price": 12800,
+    "image": "images/16-kitchenart-titanium-pan.jpg",
+    "imageAlt": "키친아트 뉴 티타늄 코팅 프라이팬 별 패턴 제품 사진",
+    "url": "https://link.coupang.com/a/jzEfH899PM",
+    "optionNote": "28cm 1개 · 20cm 9,900원 / 26cm 11,900원 · 가스·하이라이트용(인덕션 불가)",
+    "keywords": ["프라이팬", "후라이팬", "키친아트", "티타늄코팅", "주방용품"]
+  },
+  {
+    "number": "17",
+    "category": "수납템",
+    "name": "코멧 국내생산 모던 슬림서랍장 3단 (310×400×599mm)",
+    "point": "폭 31cm 슬림형, 조립 필요 없는 완제품 서랍장",
+    "price": 13970,
+    "image": "images/17-comet-slim-drawer.jpg",
+    "imageAlt": "코멧 국내생산 모던 슬림서랍장 3단 화이트 제품 사진",
+    "url": "https://link.coupang.com/a/jzEg2WlLy0",
+    "optionNote": "3단 13,970원 / 4단 16,970원 / 5단 20,970원 · 화이트·그레이·투명",
+    "keywords": ["서랍장", "슬림서랍장", "수납장", "코멧", "틈새수납"]
+  },
+  {
+    "number": "18",
+    "category": "수납템",
+    "name": "코멧 홈 베이직 스탠드 행거 (105×37×155cm)",
+    "point": "105cm 폭에 최대 20kg, 5~10분 조립 스탠드 행거",
+    "price": 11990,
+    "image": "images/18-comet-stand-hanger.jpg",
+    "imageAlt": "코멧 홈 베이직 스탠드 행거 블랙 제품 사진",
+    "url": "https://link.coupang.com/a/jzEiaeKilw",
+    "optionNote": "블랙·화이트 · 최대 적재 하중 20kg",
+    "keywords": ["행거", "스탠드행거", "옷정리", "코멧", "원룸수납"]
   }
 ]

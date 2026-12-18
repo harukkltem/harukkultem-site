@@ -102,6 +102,8 @@
   function categoryClass(category) {
     if (category === "간편식") return "category-food";
     if (category === "생활템") return "category-living";
+    if (category === "주방템") return "category-kitchen";
+    if (category === "수납템") return "category-storage";
     return "category-default";
   }
 
