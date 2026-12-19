@@ -11,6 +11,11 @@ harukkultem-site/
 ├── styles.css                  # 크림/코랄 톤 모바일 퍼스트 스타일
 ├── app.js                      # 상품 렌더링 · 검색 · 카테고리 필터
 ├── products.json               # ★ 상품 목록 (매일 추가하는 파일)
+├── aliexpress/                 # 알리익스프레스 전용 페이지 (/aliexpress/)
+│   ├── index.html              # 알리 전용 페이지 뼈대 (쿠팡 문구·링크 없음)
+│   ├── app.js                  # 알리 전용 렌더링 · 검색 · 필터
+│   ├── products.json           # ★ 알리 상품 목록 (#22~)
+│   └── images/
 ├── images/
 │   ├── 01-bibigo-mandu.jpg
 │   ├── 02-hanwoomul-japchae.jpg
@@ -79,6 +84,16 @@ python3 -m http.server 8000
 저장소 **Settings → Pages → Build and deployment**에서
 **Deploy from a branch → `main` / `/ (root)`**를 선택하면 됩니다.
 모든 이미지·스크립트 경로가 상대 경로이고 `.nojekyll`이 포함되어 있어 별도 설정 없이 동작합니다.
+
+## 알리익스프레스 전용 페이지 (`/aliexpress/`)
+
+알리익스프레스 어필리에이트 상품은 메인(쿠팡 전용) 페이지와 `products.json`에 넣지 않고
+`aliexpress/products.json`에만 추가합니다. 알리 페이지에는 쿠팡 파트너스 문구·쿠팡 상품·쿠팡 링크를
+넣지 않으며(메인으로 돌아가는 헤더 탭 1개만 예외), 상단·하단에 아래 알리 고지 문구를 유지합니다.
+
+`이 포스팅은 알리익스프레스 어필리에이트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.`
+
+알리익스프레스 공식 로고·배너 이미지는 사전 승인 없이 사용하지 않습니다(텍스트 표기만).
 
 ## 꼭 유지할 것
 

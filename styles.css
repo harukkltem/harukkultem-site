@@ -213,6 +213,12 @@ p {
   letter-spacing: 0.17em;
 }
 
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
 .header-link {
   display: inline-flex;
   align-items: center;
@@ -242,6 +248,14 @@ p {
 
 .header-link:active {
   transform: scale(0.97);
+}
+
+.header-link-sub {
+  padding: 0 11px;
+  background: #fff3ea;
+  border-color: rgba(201, 71, 43, 0.22);
+  color: var(--coral-strong);
+  font-size: 11.5px;
 }
 
 /* =========================================================
@@ -939,6 +953,10 @@ a.product-card:focus-visible {
   color: #3f6580;
 }
 
+.category-digital {
+  color: #5d4a9c;
+}
+
 .category-default {
   color: #8a6b58;
 }
@@ -1370,9 +1388,22 @@ a.product-card:focus-visible {
     font-size: 18.5px;
   }
 
+  .header-nav {
+    gap: 4px;
+  }
+
   .header-link {
     padding-inline: 11px;
     font-size: 12px;
+  }
+
+  .header-link svg {
+    display: none;
+  }
+
+  .header-link-sub {
+    padding-inline: 9px;
+    font-size: 11px;
   }
 
   .browse-hint {

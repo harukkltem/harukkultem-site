@@ -214,5 +214,41 @@
     "url": "https://link.coupang.com/a/jzEiaeKilw",
     "optionNote": "블랙·화이트 · 최대 적재 하중 20kg",
     "keywords": ["행거", "스탠드행거", "옷정리", "코멧", "원룸수납"]
+  },
+  {
+    "number": "19",
+    "category": "디지털",
+    "name": "삼성전자 PD PPS GaN C타입 초고속 충전기 25W (EP-T2510)",
+    "point": "52.2g 초소형 GaN, PD 3.0·PPS 25W 초고속 충전",
+    "price": 13880,
+    "image": "images/19-samsung-25w-gan-charger.jpg",
+    "imageAlt": "삼성전자 PD PPS GaN C타입 25W 초고속 충전기 블랙 제품 사진",
+    "url": "https://link.coupang.com/a/jBkYjkw6pM",
+    "optionNote": "케이블 미포함 · 로켓배송",
+    "keywords": ["충전기", "고속충전기", "삼성충전기", "삼성전자", "GaN", "25W", "USB-C", "C타입", "PD", "PPS", "주변기기"]
+  },
+  {
+    "number": "20",
+    "category": "디지털",
+    "name": "로지텍 무선마우스 M170 (블랙)",
+    "point": "2.4GHz 무선, AA 건전지 1개로 최대 12개월",
+    "price": 10890,
+    "image": "images/20-logitech-m170-wireless-mouse.jpg",
+    "imageAlt": "로지텍 무선마우스 M170 블랙 제품 사진",
+    "url": "https://link.coupang.com/a/jBk0iybbZQ",
+    "optionNote": "블랙·로즈·오프 화이트",
+    "keywords": ["무선마우스", "마우스", "로지텍", "M170", "사무용마우스", "데스크테리어"]
+  },
+  {
+    "number": "21",
+    "category": "디지털",
+    "name": "앱코 저소음 풀배열 멤브레인 108키 키보드 (MK108)",
+    "point": "저소음 멤브레인 풀배열 108키, 레인보우 LED",
+    "price": 18900,
+    "image": "images/21-abko-mk108-keyboard.jpg",
+    "imageAlt": "앱코 MK108 저소음 풀배열 108키 키보드 블랙 제품 사진",
+    "url": "https://link.coupang.com/a/jBk2ikqiD6",
+    "optionNote": "블랙·오트밀·블루",
+    "keywords": ["키보드", "저소음키보드", "멤브레인키보드", "앱코", "MK108", "108키", "풀배열", "사무용키보드"]
   }
 ]

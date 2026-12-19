@@ -104,6 +104,7 @@
     if (category === "생활템") return "category-living";
     if (category === "주방템") return "category-kitchen";
     if (category === "수납템") return "category-storage";
+    if (category === "디지털") return "category-digital";
     return "category-default";
   }
 
