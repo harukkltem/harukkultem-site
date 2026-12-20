@@ -250,5 +250,41 @@
     "url": "https://link.coupang.com/a/jBk2ikqiD6",
     "optionNote": "블랙·오트밀·블루",
     "keywords": ["키보드", "저소음키보드", "멤브레인키보드", "앱코", "MK108", "108키", "풀배열", "사무용키보드"]
+  },
+  {
+    "number": "25",
+    "category": "간편식",
+    "name": "곰곰 달달 꿀호떡 70g×10개입 (700g)",
+    "point": "프라이팬 5분·전자레인지 1분, 겉바속촉 꿀호떡",
+    "price": 11190,
+    "image": "images/25-gomgom-honey-hotteok.jpg",
+    "imageAlt": "곰곰 달달 꿀호떡 700g 냉동 봉지와 노릇하게 구운 꿀호떡 접시 사진",
+    "url": "https://link.coupang.com/a/jCYVonS94m",
+    "optionNote": "70g×10개입(700g) · 평점 4.5(리뷰 43,807) · 로켓배송 · 냉동 보관(-18℃ 이하)",
+    "keywords": ["꿀호떡", "호떡", "냉동호떡", "곰곰", "겨울간식", "간식", "에어프라이어", "냉동식품"]
+  },
+  {
+    "number": "26",
+    "category": "간편식",
+    "name": "삼진어묵 옛날모듬어묵 1,038g (어묵 12종 + 가쓰오소스 2개입)",
+    "point": "어묵 12종 + 가쓰오소스 2개입, 뜨끈한 어묵탕 한 상",
+    "price": 12390,
+    "image": "images/26-samjin-assorted-fishcake.jpg",
+    "imageAlt": "삼진어묵 옛날모듬어묵 1,038g 어묵 12종 봉지 사진",
+    "url": "https://link.coupang.com/a/jCYW49RlMO",
+    "optionNote": "1,038g · 평점 4.7~5.0(리뷰 약 63,000) · 로켓프레시 · 냉장 보관(0~10℃) · 알레르기 성분 확인",
+    "keywords": ["어묵", "모듬어묵", "부산어묵", "삼진어묵", "어묵탕", "가쓰오", "겨울간식", "간식"]
+  },
+  {
+    "number": "27",
+    "category": "간편식",
+    "name": "담터 핫초코 오리지날 20g×50개입 (1,000g)",
+    "point": "뜨거운 물 한 잔에 1포, 포근한 겨울 핫초코",
+    "price": 11380,
+    "image": "images/27-damtuh-hot-choco.jpg",
+    "imageAlt": "담터 핫초코 오리지날 50개입(20g×50포, 1,000g) 박스 사진",
+    "url": "https://link.coupang.com/a/jCYYPZdxzE",
+    "optionNote": "20g×50개입(1,000g) · 평점 5.0(리뷰 11,599) · 로켓배송 · 1포 87kcal",
+    "keywords": ["핫초코", "핫코코아", "코코아", "담터", "겨울음료", "겨울간식", "간식"]
   }
 ]
