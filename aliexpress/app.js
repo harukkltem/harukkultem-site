@@ -106,6 +106,7 @@
     if (category === "수납템") return "category-storage";
     if (category === "소형 가전") return "category-appliance";
     if (category === "스마트 주방 소품") return "category-kitchen";
+    if (category === "컴퓨터·IT 용품") return "category-it";
     return "category-default";
   }
 

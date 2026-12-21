@@ -957,6 +957,10 @@ a.product-card:focus-visible {
   color: #5d4a9c;
 }
 
+.category-mobile {
+  color: #1b7a8c;
+}
+
 .category-default {
   color: #8a6b58;
 }
