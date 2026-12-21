@@ -510,9 +510,10 @@ p {
 
 .board-foot {
   display: flex;
+  flex-wrap: wrap;
   align-items: flex-end;
   justify-content: space-between;
-  gap: 16px;
+  gap: 10px 16px;
   margin-top: 20px;
   padding-top: 14px;
   border-top: 1px solid rgba(255, 255, 255, 0.24);
@@ -524,11 +525,13 @@ p {
 }
 
 #heroBreakdown {
+  flex: 1 1 100%;
   color: #fff;
   font-size: 13.5px;
   font-weight: 750;
   letter-spacing: -0.02em;
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 .board-tip {
@@ -539,6 +542,10 @@ p {
   font-size: 11px;
   font-weight: 550;
   letter-spacing: -0.02em;
+}
+
+.board-foot .board-tip {
+  margin-left: auto;
 }
 
 /* =========================================================
