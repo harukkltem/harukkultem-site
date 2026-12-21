@@ -107,6 +107,7 @@
     if (category === "소형 가전") return "category-appliance";
     if (category === "스마트 주방 소품") return "category-kitchen";
     if (category === "컴퓨터·IT 용품") return "category-it";
+    if (category === "차량·드라이브 용품") return "category-drive";
     return "category-default";
   }
 
