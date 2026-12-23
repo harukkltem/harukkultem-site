@@ -1,6 +1,7 @@
 /* =========================================================
    하루꿀템 알리익스프레스 — 상품 목록 렌더링 · 검색 · 카테고리 필터
    새 상품은 products.json 배열에만 추가하면 됩니다.
+   목록은 상품 번호가 높은(최신) 순으로 표시됩니다.
    ========================================================= */
 
 (function () {
@@ -33,6 +34,20 @@
     return String(value ?? "")
       .toLowerCase()
       .replace(/[\s#]+/g, "");
+  }
+
+  function productOrderValue(product) {
+    const numeric = Number.parseInt(product.number, 10);
+    return Number.isFinite(numeric) ? numeric : -1;
+  }
+
+  // 최신 상품(번호가 가장 높은 상품)이 맨 위, 오래된 상품이 아래로 가도록 내림차순 정렬
+  function sortNewestFirst(products) {
+    return products.slice().sort((a, b) => {
+      const diff = productOrderValue(b) - productOrderValue(a);
+      if (diff !== 0) return diff;
+      return b.number.localeCompare(a.number);
+    });
   }
 
   function isSafeHttpUrl(value) {
@@ -116,9 +131,11 @@
     const rawQuery = state.query.trim();
     const normalizedQuery = normalizeText(rawQuery);
 
-    const categoryFiltered = state.products.filter(
-      (product) =>
-        state.category === "전체" || product.category === state.category
+    const categoryFiltered = sortNewestFirst(
+      state.products.filter(
+        (product) =>
+          state.category === "전체" || product.category === state.category
+      )
     );
 
     if (!normalizedQuery) return categoryFiltered;
