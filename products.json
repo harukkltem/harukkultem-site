@@ -430,5 +430,77 @@
     "url": "https://link.coupang.com/a/jGiYFutZO8",
     "optionNote": "정가 17,900원 28% 할인 · 추적 최저 10,900원(12/11) · 로켓배송 · 평점 4.5(리뷰 9,206) · 블루투스 리모컨 포함",
     "keywords": ["셀카봉", "삼각대", "셀피스틱", "셀루미", "메가스틱", "블루투스리모컨", "여행용품", "휴대폰용품"]
+  },
+  {
+    "number": "55",
+    "category": "간편식",
+    "name": "펩시 콜라 제로슈가 라임향 (용량·수량은 옵션에 따라 상이)",
+    "point": "라임 향이 톡 쏘는 제로슈가 콜라, 15,900원 · 로켓·무료배송",
+    "price": 15900,
+    "image": "images/55-pepsi-zero-lime.jpg",
+    "imageAlt": "검정 펩시 제로슈가 라임향 캔과 여러 캔이 나란히 놓인 제품 사진",
+    "url": "https://link.coupang.com/a/jHXEzsHCNM",
+    "optionNote": "일반 15,900원 · 로켓·무료배송 · 골드박스 아님 · 평점·리뷰·재고 미확인 · 용량·수량은 옵션에 따라 상이(이미지상 355ml 캔) · 업로드 직전 재확인",
+    "keywords": ["제로콜라", "펩시제로", "펩시라임", "라임콜라", "탄산음료", "제로슈가", "먹을거리"]
+  },
+  {
+    "number": "56",
+    "category": "간편식",
+    "name": "완전두유 검은콩 17곡 고칼슘 (190ml×24팩)",
+    "point": "검은콩 17곡에 칼슘까지, 아침 한 팩 두유 (12/23 골드박스)",
+    "price": 10000,
+    "image": "images/56-complete-soy-milk-black-bean-190ml-24.jpg",
+    "imageAlt": "한미 완전두유 검은콩 17곡 고칼슘 190ml 24팩 상자와 한 팩 제품 사진",
+    "url": "https://link.coupang.com/a/jHW2qENoxo",
+    "optionNote": "190ml×24팩 · 12/23 골드박스 특가 · 일반 10,000원 / 와우 7,900원(정가 15,360원·49%↓) · 로켓배송 · 평점 5.0(리뷰 9,999+) · 오늘 24시 종료 가능",
+    "keywords": ["두유", "검은콩두유", "완전두유", "고칼슘", "아침대용", "24팩", "골드박스", "간편식"]
+  },
+  {
+    "number": "57",
+    "category": "간편식",
+    "name": "이디야 시그니처 더블 블렌드 아메리카노 (1g×100개입)",
+    "point": "스틱 하나에 약 149원꼴, 사무실·집 커피 100개입",
+    "price": 14900,
+    "image": "images/57-ediye-signature-double-blend-americano-100.jpg",
+    "imageAlt": "이디야 시그니처 더블 블렌드 아메리카노 100개입 파란색 박스 제품 사진",
+    "url": "https://link.coupang.com/a/jHW4cmbYdg",
+    "optionNote": "1g×100개입 · 12/23 골드박스 특가 · 일반 14,900원 / 와우 10,870원(정가 22,900원·53%↓) · 로켓배송 · 평점 5.0(리뷰 1,366) · 오늘 24시 종료 가능",
+    "keywords": ["아메리카노", "스틱커피", "이디야", "커피믹스", "100개입", "사무실커피", "골드박스", "간편식"]
+  },
+  {
+    "number": "58",
+    "category": "디지털",
+    "name": "로지텍 G102IC 2세대 LIGHTSYNC 게이밍 유선마우스",
+    "point": "PC방 그 손맛, 85g·최대 8,000 DPI·6버튼 RGB 마우스",
+    "price": 23100,
+    "image": "images/58-logitech-g102ic-mouse.jpg",
+    "imageAlt": "로지텍 G102IC 2세대 LIGHTSYNC 게이밍 유선마우스 검정 단독 컷",
+    "url": "https://link.coupang.com/a/jHW5SueySy",
+    "optionNote": "블랙·화이트 동일 가격 23,100원 · 평점 4.7(리뷰 48,000+ · 실측 48,489) · 로켓배송 · 가전디지털 베스트 3위 · 85g·최대 8,000 DPI·6버튼·LIGHTSYNC RGB · 옵션·보증 조건은 상품 페이지 확인",
+    "keywords": ["로지텍", "G102IC", "게이밍마우스", "유선마우스", "PC방마우스", "RGB마우스", "디지털"]
+  },
+  {
+    "number": "59",
+    "category": "디지털",
+    "name": "필립스 무선 ENC 마이크 블루투스 이어폰 (TAT1109)",
+    "point": "통화용 ENC 마이크를 단 커널형 블루투스 이어폰, 18,800원",
+    "price": 18800,
+    "image": "images/59-philips-enc-bluetooth-earbuds.jpg",
+    "imageAlt": "필립스 무선 ENC 마이크 블루투스 이어폰 화이트와 충전 케이스",
+    "url": "https://link.coupang.com/a/jHXPlL81Zc",
+    "optionNote": "화이트·블랙 동일 가격 18,800원 · 평점 4.5(리뷰 17,499) · 통화용 ENC 마이크(ANC 아님) · 로켓배송 · 가전디지털 베스트 39위 · 모델명 TAT1109 · 충전 케이스 포함",
+    "keywords": ["필립스", "무선이어폰", "블루투스이어폰", "ENC마이크", "통화이어폰", "TAT1109", "이어폰", "디지털"]
+  },
+  {
+    "number": "60",
+    "category": "디지털",
+    "name": "머큐시스 300Mbps WiFi 공유기 MW301R",
+    "point": "원룸·자취방 와이파이용 300Mbps 2×2 MIMO 공유기, 12,900원",
+    "price": 12900,
+    "image": "images/60-mercusys-mw301r-wifi-router.jpg",
+    "imageAlt": "머큐시스 MW301R 300Mbps WiFi 공유기 흰색 본체와 안테나 2개",
+    "url": "https://link.coupang.com/a/jHW88yrxro",
+    "optionNote": "12,900원(정가 16,900원·14%↓) · 평점 4.5(리뷰 9,700+ · 7,539~9,789 표기) · 로켓배송 · 가전디지털 베스트 37위 · 90일 최저 · 300Mbps·2×2 MIMO·안테나 2개 · 설치·요금제는 상품 페이지 확인",
+    "keywords": ["WiFi공유기", "와이파이공유기", "머큐시스", "MW301R", "원룸와이파이", "무선공유기", "디지털"]
   }
 ]

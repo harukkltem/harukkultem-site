@@ -124,6 +124,7 @@
     if (category === "컴퓨터·IT 용품") return "category-it";
     if (category === "차량·드라이브 용품") return "category-drive";
     if (category === "생활용품") return "category-living";
+    if (category === "휴대폰·태블릿 용품") return "category-mobile";
     return "category-default";
   }
 
