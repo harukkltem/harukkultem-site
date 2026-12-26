@@ -1,5 +1,77 @@
 [
   {
+    "number": "96",
+    "category": "디지털",
+    "name": "OMIIYA 가상 7.1채널 3D 사운드 USB 게이밍 헤드셋 (H59)",
+    "point": "가상 7.1채널·아이스 블루 LED·노이즈 캔슬링 마이크 USB 헤드셋",
+    "price": 19900,
+    "image": "images/96-omiiya-gaming-headset.jpg",
+    "imageAlt": "아이스 블루 LED가 켜진 OMIIYA USB 게이밍 헤드셋",
+    "url": "https://link.coupang.com/a/jMW1uzYbYG",
+    "optionNote": "12/26 실측 19,900원(오늘 골드박스 아님) · 가전디지털 베스트 72위 · 평점 5.0(리뷰 9,999+) · 로켓배송 · 가상 7.1채널·USB 유선·노이즈 캔슬링 마이크·아이스 블루 LED · 모델 H59",
+    "keywords": ["게이밍헤드셋", "OMIIYA", "7.1채널", "USB헤드셋", "마이크", "컴퓨터"]
+  },
+  {
+    "number": "95",
+    "category": "디지털",
+    "name": "에이티케이 블루투스 게이밍 유무선 마우스 VXE R1 SE+",
+    "point": "55g 초경량 3모드 게이밍 마우스, PAW3395 SE·18,000 DPI",
+    "price": 25900,
+    "image": "images/95-vxe-r1-se-plus-mouse.jpg",
+    "imageAlt": "화이트 VXE R1 SE+ 무선 게이밍 마우스 단독 컷",
+    "url": "https://link.coupang.com/a/jMWZTspGSq",
+    "optionNote": "12/26 실측 25,900원(오늘 골드박스 아님) · 가전디지털 베스트 46위 · 평점 5.0(리뷰 9,999+) · 로켓배송 · 55g·120.6×64×37.8mm · PAW3395 SE·18,000 DPI·1,000Hz 폴링레이트 · 500mAh(최대 약 70시간)·USB-C · 2.4GHz/블루투스 5.4/유선 · HUANO 스위치",
+    "keywords": ["게이밍마우스", "VXE R1 SE+", "에이티케이", "무선마우스", "초경량", "컴퓨터"]
+  },
+  {
+    "number": "94",
+    "category": "디지털",
+    "name": "티피링크 하이게인 무선 랜카드 AC1300 Archer T3U Plus (1개)",
+    "point": "데스크탑에 USB로 꽂으면 끝, AC1300 듀얼 밴드 와이파이",
+    "price": 18900,
+    "image": "images/94-tp-link-archer-t3u-plus.jpg",
+    "imageAlt": "티피링크 Archer T3U Plus 무선 랜카드(안테나 포함) 단독 컷",
+    "url": "https://link.coupang.com/a/jMWXQPbN5o",
+    "optionNote": "12/26 골드박스(~12/27 07:00) · 일반 18,900원 / 와우 14,900원(정가 25,900원 · 27%↓) · 평점 5.0(리뷰 4,268) · 로켓배송 · AC1300(5GHz 867Mbps·2.4GHz 400Mbps)·USB 3.0·하이게인 안테나·MU-MIMO · Windows 11/10/8.1/8/7·Mac OS 10.15 이하 · 골드박스 조기 종료·품절 가능",
+    "keywords": ["무선랜카드", "티피링크", "Archer T3U Plus", "와이파이", "데스크탑", "골드박스"]
+  },
+  {
+    "number": "93",
+    "category": "간편식",
+    "name": "남양과수원 제로 사과 190ml×48개",
+    "point": "제로 슈가 사과 음료 48캔, 1개 약 288원꼴",
+    "price": 13800,
+    "image": "images/93-namyang-zero-apple-48.jpg",
+    "imageAlt": "남양과수원 제로 사과 190ml 캔 48개 묶음",
+    "url": "https://link.coupang.com/a/jMWV7KIY4y",
+    "optionNote": "12/26 골드박스(~12/27 07:00) · 일반 13,800원 / 와우 13,110원(정가 29,800원 · 54%↓) · 평점 5.0(리뷰 5,055) · 로켓배송 · 190ml×48개(1개 약 288원꼴) · 제로 슈가 · 골드박스 조기 종료·품절 가능",
+    "keywords": ["제로사과", "남양과수원", "제로음료", "사과주스", "48개", "골드박스"]
+  },
+  {
+    "number": "92",
+    "category": "간편식",
+    "name": "선농원 실비김치 1.2kg",
+    "point": "라면·밥 한 그릇에 올려 먹기 좋은 1.2kg 실비김치",
+    "price": 13900,
+    "image": "images/92-seonnongwon-silbi-kimchi.jpg",
+    "imageAlt": "선농원 실비김치 1.2kg 봉지",
+    "url": "https://link.coupang.com/a/jMWUeR6sp2",
+    "optionNote": "12/26 골드박스(~12/27 07:00) · 일반 13,900원 / 와우 11,810원 · 평점 4.5(리뷰 9,999+) · 로켓프레시 · 1.2kg×1개 · 냉장 보관 · 골드박스 조기 종료·품절 가능",
+    "keywords": ["김치", "실비김치", "선농원", "로켓프레시", "반찬", "골드박스"]
+  },
+  {
+    "number": "91",
+    "category": "간편식",
+    "name": "농심 너구리 얼큰한맛 120g×15개",
+    "point": "끓는 물에 면만 넣으면 뚝딱, 얼큰한 국물 너구리 15개",
+    "price": 13260,
+    "image": "images/91-nongshim-neoguri-15.jpg",
+    "imageAlt": "농심 너구리 얼큰한맛 120g 5개입 묶음 3개(총 15개)",
+    "url": "https://link.coupang.com/a/jMWSiwTqlE",
+    "optionNote": "12/26 골드박스(~12/27 07:00) · 일반 13,260원 / 와우 11,310원 · 평점 5.0(리뷰 9,999+) · 로켓배송 · 120g×15개(1개 약 884원꼴) · 판매율 86%(조기 품절 가능) · 골드박스 조기 종료·품절 가능",
+    "keywords": ["너구리", "라면", "농심", "얼큰한맛", "간편식", "골드박스"]
+  },
+  {
     "number": "84",
     "category": "디지털",
     "name": "삼성전자 45W 3포트 초고속 충전 보조배터리 20,000mAh EB-P4520XUEGKR (0.3m 케이블 포함)",
