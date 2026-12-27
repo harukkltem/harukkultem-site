@@ -259,6 +259,90 @@ p {
 }
 
 /* =========================================================
+   Platform switch (쿠팡 ↔ 알리익스프레스)
+   ========================================================= */
+
+.platform-bar {
+  background: rgba(255, 249, 242, 0.72);
+  border-bottom: 1px solid rgba(103, 68, 45, 0.08);
+}
+
+.platform-bar-inner {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  max-width: 1216px;
+  margin-inline: auto;
+  padding: 9px var(--gutter);
+}
+
+.platform-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px;
+  width: min(100%, 420px);
+  padding: 5px;
+  border: 1px solid rgba(201, 71, 43, 0.16);
+  border-radius: 999px;
+  background: #ffe9da;
+  box-shadow: inset 0 1px 2px rgba(92, 50, 21, 0.05);
+}
+
+.platform-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 42px;
+  padding: 0 8px;
+  border-radius: 999px;
+  color: var(--ink-soft);
+  font-size: 13.5px;
+  font-weight: 750;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease,
+    transform 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.platform-tab:hover {
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--coral-strong);
+}
+
+.platform-tab:active {
+  transform: scale(0.98);
+}
+
+.platform-tab.is-active,
+.platform-tab.is-active:hover {
+  background: var(--coral-strong);
+  color: #fff;
+  box-shadow: 0 7px 16px rgba(201, 71, 43, 0.26);
+}
+
+.platform-tab-arrow {
+  flex: 0 0 auto;
+  width: 13px;
+  height: 13px;
+  opacity: 0.72;
+  transition: transform 0.2s ease;
+}
+
+.platform-tab:hover .platform-tab-arrow {
+  opacity: 1;
+  transform: translateX(2px);
+}
+
+.platform-tab-back:hover .platform-tab-arrow {
+  transform: translateX(-2px);
+}
+
+/* =========================================================
    Affiliate disclosure (top)
    ========================================================= */
 
@@ -1395,6 +1479,16 @@ a.product-card:focus-visible {
 }
 
 @media (max-width: 389px) {
+  .platform-bar-inner {
+    padding-block: 7px;
+  }
+
+  .platform-tab {
+    min-height: 40px;
+    padding-inline: 6px;
+    font-size: 12.5px;
+  }
+
   .brand-text small {
     display: none;
   }
@@ -1501,6 +1595,19 @@ a.product-card:focus-visible {
 }
 
 @media (min-width: 700px) {
+  .platform-bar-inner {
+    padding-block: 11px;
+  }
+
+  .platform-tabs {
+    width: min(100%, 460px);
+  }
+
+  .platform-tab {
+    min-height: 44px;
+    font-size: 14.5px;
+  }
+
   .header-inner {
     min-height: 70px;
     padding-block: 11px;
