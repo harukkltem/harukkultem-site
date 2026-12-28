@@ -1,5 +1,77 @@
 [
   {
+    "number": "123",
+    "category": "디지털",
+    "name": "홈플래닛 LED 모니터 조명 터치식 스크린바 (블랙)",
+    "point": "모니터 위에 얹어 터치로 켜는 LED 스크린바 조명",
+    "price": 16730,
+    "image": "images/123-homeplanet-monitor-light-bar.jpg",
+    "imageAlt": "홈플래닛 LED 모니터 조명 터치식 스크린바 블랙",
+    "url": "https://link.coupang.com/a/jQhglMDmlo",
+    "optionNote": "12/28 확인 16,730원(골드박스 아님) · 정가 28,500원(41%↓) · 평점 5.0(리뷰 840) · 로켓배송 · 터치식 · 블랙 1개",
+    "keywords": ["홈플래닛", "모니터조명", "스크린바", "LED스크린바", "모니터라이트", "데스크셋업"]
+  },
+  {
+    "number": "122",
+    "category": "디지털",
+    "name": "로지텍 무소음 블루투스 무선 마우스 M240 (로즈핑크·블랙·퓨어화이트)",
+    "point": "딸깍 소리 줄인 무소음 스위치, 블루투스 무선 마우스 M240",
+    "price": 14040,
+    "image": "images/122-logitech-m240-mouse.jpg",
+    "imageAlt": "로지텍 무소음 무선 마우스 M240 블랙",
+    "url": "https://link.coupang.com/a/jQhetw9oHY",
+    "optionNote": "12/28 확인 · 14,040원 · 평점 5.0(리뷰 9,075) · 로켓 무료배송·새벽배송 · 로즈핑크 / 블랙 / 퓨어화이트 각 14,040원 · 무소음 스위치 · 블루투스 무선 · 골드박스 아님",
+    "keywords": ["로지텍", "M240", "무소음마우스", "무선마우스", "블루투스마우스", "데스크셋업"]
+  },
+  {
+    "number": "121",
+    "category": "디지털",
+    "name": "로지텍 USB 유선 일반형 키보드 K120 (제조사축)",
+    "point": "사무실·집 데스크 표준, 104키 유선 USB 키보드 K120",
+    "price": 12900,
+    "image": "images/121-logitech-k120-keyboard.jpg",
+    "imageAlt": "로지텍 USB 유선 일반형 키보드 K120 블랙",
+    "url": "https://link.coupang.com/a/jQhctOSFSC",
+    "optionNote": "12/28 확인 · 12,900원 · 평점 5.0(리뷰 16,889) · 로켓 무료배송·새벽배송 · K120 · 제조사축(멤브레인) · 104키 일반형 · 유선 USB · 골드박스 아님",
+    "keywords": ["로지텍", "K120", "유선키보드", "키보드", "데스크셋업", "컴퓨터주변기기"]
+  },
+  {
+    "number": "120",
+    "category": "간편식",
+    "name": "스프라이트 제로 사이다 with TEA 350ml×24개",
+    "point": "티가 들어간 스프라이트 제로 사이다 350ml 24캔, 1캔 약 579원꼴",
+    "price": 13900,
+    "image": "images/120-sprite-zero-cider-tea.jpg",
+    "imageAlt": "스프라이트 제로 사이다 with TEA 350ml 24캔 묶음",
+    "url": "https://link.coupang.com/a/jQhauYDz3s",
+    "optionNote": "12/28 골드박스(~12/29 07:00) · 일반 13,900원 / 와우 11,810원(정가 23,000원 · 40%↓) · 평점 5.0(리뷰 2,455) · 로켓배송 · 350ml×24개(1캔 약 579원꼴) · 골드박스 조기 종료·품절 가능",
+    "keywords": ["스프라이트", "제로사이다", "위드티", "탄산음료", "제로", "골드박스"]
+  },
+  {
+    "number": "119",
+    "category": "간편식",
+    "name": "환타 파인애플 350ml×24개",
+    "point": "파인애플향 환타 350ml 24캔, 1캔 약 663원꼴 (350ml×24개 옵션 기준)",
+    "price": 15900,
+    "image": "images/119-fanta-pineapple.jpg",
+    "imageAlt": "환타 파인애플 350ml 24캔 묶음",
+    "url": "https://link.coupang.com/a/jQg8gRrXGu",
+    "optionNote": "12/28 골드박스(~12/29 07:00) · 350ml×24개 옵션 기준 일반 15,900원 / 와우 11,920원(정가 23,500원 · 32%↓) · 평점 5.0(리뷰 22,211) · 로켓배송 · 기본 진입 옵션은 250ml×60개 34,010원 → 반드시 350ml×24개 옵션 선택 · 골드박스 조기 종료·품절 가능",
+    "keywords": ["환타", "파인애플", "탄산음료", "환타파인애플", "24캔", "골드박스"]
+  },
+  {
+    "number": "118",
+    "category": "간편식",
+    "name": "나랑드사이다 제로 파인애플 245ml×30개",
+    "point": "파인애플향 제로 칼로리 탄산 245ml 30캔, 1캔 약 430원꼴",
+    "price": 12890,
+    "image": "images/118-narangd-cider-zero-pineapple.jpg",
+    "imageAlt": "나랑드사이다 제로 파인애플 245ml 30캔 묶음",
+    "url": "https://link.coupang.com/a/jQg51xwGrc",
+    "optionNote": "12/28 골드박스(~12/29 07:00) · 일반 12,890원 / 와우 10,950원 · 정가 미표시 · 평점 5.0(리뷰 47,517) · 로켓배송 · 245ml×30개(1캔 약 430원꼴) · 골드박스 조기 종료·품절 가능",
+    "keywords": ["나랑드사이다", "제로사이다", "파인애플", "탄산음료", "제로칼로리", "골드박스"]
+  },
+  {
     "number": "111",
     "category": "생활템",
     "name": "페브리즈 세균 냄새 탈취 플러스 섬유탈취제 깨끗한향 360ml×3개",
