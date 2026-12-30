@@ -1056,6 +1056,10 @@ a.product-card:focus-visible {
   color: #2e7d5b;
 }
 
+.category-camping {
+  color: #6b7a2e;
+}
+
 .category-default {
   color: #8a6b58;
 }

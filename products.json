@@ -1,5 +1,77 @@
 [
   {
+    "number": "153",
+    "category": "캠핑용품",
+    "name": "밴프 시그니처 릴렉스 캠핑체어 대 (베이지)",
+    "point": "대형 릴렉스형 캠핑체어, 베이지",
+    "price": 38370,
+    "image": "images/153-bamf-signature-relax-camping-chair-beige.jpg",
+    "imageAlt": "밴프 시그니처 릴렉스 캠핑체어 대 베이지",
+    "url": "https://link.coupang.com/a/jTAv612JlQ",
+    "optionNote": "12/30 확인 38,370~40,400원(타이밍 38,370원 ~ 4UPrice 40,400원 · 판매처별 상이) · 정가 67,900원 · 평점 5.0(리뷰 1,387) · 로켓배송 · 대형 · 베이지 · 와우회원가 미확인",
+    "keywords": ["캠핑의자", "릴렉스체어", "캠핑체어", "밴프", "감성캠핑", "캠핑"]
+  },
+  {
+    "number": "152",
+    "category": "캠핑용품",
+    "name": "원스위크라이프 접이식 백패킹 경량스틸 캠핑 체어 (카키)",
+    "point": "경량스틸 소재 접이식 백패킹 캠핑 체어",
+    "price": 28500,
+    "image": "images/152-oneweeklife-backpacking-steel-camping-chair-khaki.jpg",
+    "imageAlt": "원스위크라이프 접이식 백패킹 경량스틸 캠핑 체어 카키",
+    "url": "https://link.coupang.com/a/jTAuhzBtS0",
+    "optionNote": "12/30 확인 28,500원(골드박스 아님·평시가) · 정가 56,800원 · 평점 4.5(리뷰 1,497) · 로켓배송 · 카키 · 브라운/베이지 29,900원 · 와우회원가 미확인",
+    "keywords": ["캠핑의자", "백패킹", "경량의자", "캠핑체어", "원스위크라이프", "캠핑"]
+  },
+  {
+    "number": "151",
+    "category": "캠핑용품",
+    "name": "레토 경량 접이식 와이드 롱 컴포트 캠핑의자 LCP-CL06 (카키)",
+    "point": "와이드 롱 시트의 경량 접이식 캠핑의자 LCP-CL06",
+    "price": 22500,
+    "image": "images/151-leto-wide-long-comfort-camping-chair-khaki.jpg",
+    "imageAlt": "레토 경량 접이식 와이드 롱 컴포트 캠핑의자 카키",
+    "url": "https://link.coupang.com/a/jTAsrV5SlE",
+    "optionNote": "12/30 확인 22,500원(골드박스 아님·평시가) · 정가 50,000원 · 평점 4.5(리뷰 267) · 로켓배송 · LCP-CL06 · 카키 · 와우회원가 미확인",
+    "keywords": ["캠핑의자", "접이식의자", "캠핑체어", "레토", "차박", "캠핑"]
+  },
+  {
+    "number": "150",
+    "category": "간편식",
+    "name": "오가닉프렌즈 정성 벌꿀 생강청 620g",
+    "point": "벌꿀 생강청 620g, 따뜻한 물에 한 잔",
+    "price": 15900,
+    "image": "images/150-organicfriends-honey-ginger-tea-620g.jpg",
+    "imageAlt": "오가닉프렌즈 정성 벌꿀 생강청 620g",
+    "url": "https://link.coupang.com/a/jTAqpCEv4S",
+    "optionNote": "12/30 골드박스(~12/31 07:00) · 일반 15,900원 / 와우 12,900원 · 정가 25,900원 · 평점 4.5(리뷰 2,682) · 로켓배송 · 620g · 골드박스 조기 종료·품절 가능",
+    "keywords": ["생강청", "벌꿀생강청", "차", "겨울차", "오가닉프렌즈", "골드박스"]
+  },
+  {
+    "number": "149",
+    "category": "간편식",
+    "name": "이가자연면 누룽제비 오리지널 882g",
+    "point": "누룽지 떡국식 간편식 147g×6, 882g 한 봉지",
+    "price": 14150,
+    "image": "images/149-igajanmyeon-nurungjebi-882g.png",
+    "imageAlt": "이가자연면 누룽제비 오리지널 882g",
+    "url": "https://link.coupang.com/a/jTAHc33XoG",
+    "optionNote": "12/30 골드박스(~12/31 07:00) · 일반 14,150원 / 와우 13,910원 · 정가 19,200원(26%↓) · 평점 5.0(리뷰 443) · 판매자배송 · 882g · 골드박스 조기 종료·품절 가능",
+    "keywords": ["누룽제비", "누룽지", "떡국", "간편식", "겨울한끼", "골드박스"]
+  },
+  {
+    "number": "148",
+    "category": "간편식",
+    "name": "경성당 현미 누룽지 1kg",
+    "point": "현미 누룽지 1kg 한 봉지, 물만 부으면 누룽지 한 그릇",
+    "price": 10100,
+    "image": "images/148-gyeongseongdang-brown-rice-nurungji-1kg.jpg",
+    "imageAlt": "경성당 현미 누룽지 1kg",
+    "url": "https://link.coupang.com/a/jTAmPDt0eG",
+    "optionNote": "12/30 골드박스(~12/31 07:00) · 일반 10,100원 / 와우 8,580원 · 정가 미표시(목록 40%↓) · 평점 4.5(리뷰 6,306) · 로켓배송 · 1kg · 골드박스 조기 종료·품절 가능",
+    "keywords": ["누룽지", "현미누룽지", "겨울간식", "간편식", "경성당", "골드박스"]
+  },
+  {
     "number": "141",
     "category": "생활템",
     "name": "베베앙 시그니처 유아물티슈 캡형 100매×10개 (50g)",

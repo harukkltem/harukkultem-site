@@ -122,6 +122,7 @@
     if (category === "디지털") return "category-digital";
     if (category === "휴대폰·태블릿") return "category-mobile";
     if (category === "욕실·청소 용품") return "category-bath";
+    if (category === "캠핑용품") return "category-camping";
     return "category-default";
   }
 
