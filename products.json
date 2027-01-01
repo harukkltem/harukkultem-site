@@ -1,5 +1,77 @@
 [
   {
+    "number": "183",
+    "category": "캠핑용품",
+    "name": "HIKEMAN 원터치 텐트 6각 대형 3-4인용 5-8인용 (세트A)",
+    "point": "펴기만 하면 되는 6각 원터치 캠핑 텐트, 세트A",
+    "price": 85900,
+    "image": "images/183-hikeman-automatic-hexagon-tent.jpg",
+    "imageAlt": "HIKEMAN 원터치 텐트 6각 대형 세트A",
+    "url": "https://link.coupang.com/a/jWTvDutISi",
+    "optionNote": "4UPrice 2026-12-28 최신 확인가 85,900원(1/1 재확인 필요 · 평시가·골드박스 아님 · 와우회원가 미확인) · 평점 4.5(리뷰 399) · 무료배송 · 6각 대형 · 세트A · 세트B(49,900원) 품절",
+    "keywords": ["원터치텐트", "텐트", "캠핑텐트", "HIKEMAN", "캠핑", "겨울캠핑"]
+  },
+  {
+    "number": "182",
+    "category": "캠핑용품",
+    "name": "노뉴 프리미엄 직사각형 미니 화로 NONEW-MB2000 + 고체연료 30g×20p 세트",
+    "point": "고체연료까지 들은 미니 화로 세트, 캠핑 불멍용",
+    "price": 57900,
+    "image": "images/182-nonew-mini-firepit-nonew-mb2000.jpg",
+    "imageAlt": "노뉴 프리미엄 직사각형 미니 화로 NONEW-MB2000",
+    "url": "https://link.coupang.com/a/jWTtTIuf00",
+    "optionNote": "2027-01-01 4UPrice·에누리 확인가 57,900원(평시가·골드박스 아님 · 와우회원가 미확인) · 평점 4.5(리뷰 467) · 로켓배송 · 24×13×1.5cm · 에탄올 고체연료 방식 · 단품(48,900원)과 혼동 주의",
+    "keywords": ["미니화로", "화로", "불멍", "노뉴", "캠핑화로", "고체연료"]
+  },
+  {
+    "number": "181",
+    "category": "캠핑용품",
+    "name": "BLACKDOG 마운틴 2.0 4방향 캠핑 웨건 260L + 테이블 상판 세트 (블랙)",
+    "point": "260L 웨건에 테이블 상판까지, 1/1 골드박스",
+    "price": 54460,
+    "image": "images/181-blackdog-mountain-wagon-260l.jpg",
+    "imageAlt": "BLACKDOG 마운틴 2.0 캠핑 웨건 260L + 테이블 상판 세트",
+    "url": "https://link.coupang.com/a/jWTrYF7ZV6",
+    "optionNote": "1/1 골드박스(~1/2 07:00) · 와우 33,900원(57%↓) / 일반 54,460원 · 정가 79,900원 · 평점 4.5(리뷰 181) · 로켓배송·무료배송 · 260L · 모델 CBD2550JJ048 · 조기 품절 가능",
+    "keywords": ["캠핑웨건", "웨건", "BLACKDOG", "블랙독", "캠핑카트", "골드박스"]
+  },
+  {
+    "number": "180",
+    "category": "간편식",
+    "name": "돈시몬 착즙 오렌지 주스 2L (1개)",
+    "point": "2리터 착즙 오렌지 주스, 1/1 골드박스",
+    "price": 11980,
+    "image": "images/180-donsimon-orange-juice-2l.jpg",
+    "imageAlt": "돈시몬 착즙 오렌지 주스 2L",
+    "url": "https://link.coupang.com/a/jWTp3Wyprg",
+    "optionNote": "1/1 골드박스(~1/2 07:00) · 일반 11,980원 / 와우 9,100원(24%↓) · 정가 미표시 · 평점 5.0(리뷰 9,999+) · 로켓배송(로켓프레시 표기 혼재) · 2L · 조기 품절 가능",
+    "keywords": ["오렌지주스", "착즙주스", "돈시몬", "주스", "신년", "골드박스"]
+  },
+  {
+    "number": "179",
+    "category": "간편식",
+    "name": "지도표성경 녹차 식탁김 5g×32개",
+    "point": "한 봉지에 32개, 녹차 식탁김 · 1/1 골드박스",
+    "price": 14900,
+    "image": "images/179-jidopyo-green-tea-table-gim-32pack.jpg",
+    "imageAlt": "지도표성경 녹차 식탁김 5g×32개",
+    "url": "https://link.coupang.com/a/jWTnPmbobY",
+    "optionNote": "1/1 골드박스(~1/2 07:00) · 일반 14,900원 / 와우 12,990원(정가 17,900원 27%↓) · 평점 5.0(리뷰 9,999+) · 로켓배송 · 5g×32개 · 조기 품절 가능",
+    "keywords": ["식탁김", "김", "녹차김", "지도표성경", "신년", "골드박스"]
+  },
+  {
+    "number": "178",
+    "category": "간편식",
+    "name": "떡먹보 가래떡은 먹어보았니 개별포장 당일제조 흰가래떡 2kg (1개)",
+    "point": "개별 포장에 당일 제조한 흰가래떡 2kg, 1/1 골드박스",
+    "price": 15140,
+    "image": "images/178-teokmeokbo-white-ricecake-2kg.jpg",
+    "imageAlt": "떡먹보 개별포장 흰가래떡 2kg",
+    "url": "https://link.coupang.com/a/jWTl20jHC8",
+    "optionNote": "1/1 골드박스(~1/2 07:00) · 일반 15,140원 / 와우 14,330원(정가 17,500원 13%↓) · 평점 4.5(리뷰 9,999+) · 무료배송(로켓 여부 미표기) · 2kg · 개별포장·당일제조 · 조기 품절 가능",
+    "keywords": ["가래떡", "떡", "흰가래떡", "떡먹보", "신년", "골드박스"]
+  },
+  {
     "number": "171",
     "category": "휴대폰·태블릿",
     "name": "앤커 사운드코어 C50i 오픈형 블루투스 이어폰 (블랙·D1101)",
