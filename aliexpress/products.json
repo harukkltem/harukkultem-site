@@ -1,5 +1,77 @@
 [
   {
+    "number": "207",
+    "category": "컴퓨터·IT 용품",
+    "name": "베이스어스(Baseus) 11-in-1 USB-C 도킹 스테이션 (11-in-1 for Windows)",
+    "point": "윈도우는 트리플, 맥은 듀얼 — 11-in-1 USB-C 도킹 스테이션",
+    "price": 128730,
+    "image": "images/207-ali-baseus-11in1-docking-station.jpg",
+    "imageAlt": "베이스어스 11-in-1 USB-C 도킹 스테이션",
+    "url": "https://s.click.aliexpress.com/e/_c40dcj5w",
+    "optionNote": "128,730원(원가 144,179원) · 종료 1/7 23:59 · 11-in-1 for Windows(for Mac 별도) · 평점 4.8(리뷰 62) · 500+ 판매 · 1인당 1개 · 2개 이상 구매 시 10% 추가 할인 · 무료배송 1/07~13 · 무료 반품",
+    "keywords": ["도킹스테이션", "USB-C허브", "베이스어스", "Baseus", "11in1", "노트북허브"]
+  },
+  {
+    "number": "206",
+    "category": "컴퓨터·IT 용품",
+    "name": "벤션 스마트 스크린 13 in 1 도킹 스테이션 (13 in 1)",
+    "point": "앞면 스마트 스크린에 트리플 모니터까지, 13 in 1 도크",
+    "price": 113631,
+    "image": "images/206-ali-vention-smart-screen-13in1-dock.jpg",
+    "imageAlt": "벤션 스마트 스크린 13 in 1 도킹 스테이션",
+    "url": "https://s.click.aliexpress.com/e/_c43sW2sc",
+    "optionNote": "Choice 한정 특가 113,631원(원가 132,369원) · 종료 1/7 23:59 · 13 in 1 · 평점 4.7(리뷰 20) · 155 판매 · 1인당 최대 3개 · 무료배송 1/07~13 · 무료 반품",
+    "keywords": ["도킹스테이션", "USB-C허브", "벤션", "스마트스크린", "노트북허브", "트리플모니터"]
+  },
+  {
+    "number": "205",
+    "category": "컴퓨터·IT 용품",
+    "name": "하기비스 USB4 도킹 스테이션 (BD246A)",
+    "point": "40Gbps·8K 도크, 화면 세 대를 연결하는 USB4 도킹 스테이션",
+    "price": 100186,
+    "image": "images/205-ali-hagibis-usb4-docking-station.jpg",
+    "imageAlt": "하기비스 USB4 도킹 스테이션",
+    "url": "https://s.click.aliexpress.com/e/_c31S3IRE",
+    "optionNote": "Choice 한정 특가 100,186원(원가 225,259원) · 종료 1/7 23:59 · BD246A · 평점 4.9(리뷰 115) · 500+ 판매 · 1인당 1개 · 무료배송 1/07~13 · 무료 반품",
+    "keywords": ["도킹스테이션", "USB4", "하기비스", "USB-C허브", "노트북허브", "썬더볼트"]
+  },
+  {
+    "number": "204",
+    "category": "캠핑용품",
+    "name": "리토칼라 LF-986 LED 작업용 조명 (500LM COB, LF-986)",
+    "point": "손바닥만 한 500LM COB 미니 작업등, 자석 부착 · 신규 회원 혜택가",
+    "price": 19838,
+    "image": "images/204-ali-liitokala-lf986-work-light.jpg",
+    "imageAlt": "리토칼라 LF-986 LED 작업용 조명",
+    "url": "https://s.click.aliexpress.com/e/_c4tUwh8o",
+    "optionNote": "신규 회원 전용 혜택가 19,838원(일반 회원가 미표시) · Choice 한정 특가 · 종료 1/7 23:59 · LF-986 · 평점 4.9(리뷰 366) · 1,000+ 판매 · 1인당 1개 · 쿠폰 코드 LIITOKALA99 · 무료배송 1/07~13 · 무료 반품",
+    "keywords": ["작업등", "랜턴", "리토칼라", "LF-986", "COB조명", "캠핑조명"]
+  },
+  {
+    "number": "203",
+    "category": "캠핑용품",
+    "name": "HOMEFISH 휴대용 태양광 캠핑 조명 (Warm Lighting)",
+    "point": "낮엔 태양광 충전, 밤엔 텐트 조명으로 — 5,000+ 판매 캠핑 조명",
+    "price": 15872,
+    "image": "images/203-ali-homefish-solar-camping-light.jpg",
+    "imageAlt": "HOMEFISH 휴대용 태양광 캠핑 조명",
+    "url": "https://s.click.aliexpress.com/e/_c4KyRyR2",
+    "optionNote": "Choice 한정 특가 15,872원(원가 20,616원) · 종료 1/7 23:59 · Warm Lighting · 평점 4.8(리뷰 347) · 5,000+ 판매 · 1인당 1개 · 배터리 포함 · 무료배송 1/07~13 · 무료 반품",
+    "keywords": ["태양광랜턴", "캠핑조명", "HOMEFISH", "휴대용랜턴", "정원조명", "캠핑랜턴"]
+  },
+  {
+    "number": "202",
+    "category": "캠핑용품",
+    "name": "태양광 충전식 다중 날개형 접이식 랜턴 (LY23 Light)",
+    "point": "날개처럼 펼쳐 텐트에 거는 태양광 접이식 랜턴, Choice 한정 특가",
+    "price": 10900,
+    "image": "images/202-ali-solar-folding-wing-lantern.jpg",
+    "imageAlt": "태양광 충전식 다중 날개형 접이식 랜턴",
+    "url": "https://s.click.aliexpress.com/e/_c2R68ioU",
+    "optionNote": "Choice 한정 특가 10,900원(원가 23,314원) · 종료 1/7 23:59 · LY23 Light · 평점 4.9(리뷰 287 · 유사 상품 리뷰 집계) · 2,000+ 판매 집계 · 1인당 최대 20개 · 배터리 포함 · 무료배송 1/07~12 · 무료 반품",
+    "keywords": ["태양광랜턴", "접이식랜턴", "캠핑랜턴", "캠핑조명", "랜턴", "감성캠핑"]
+  },
+  {
     "number": "192",
     "category": "생활용품",
     "name": "스테인리스 이중벽 진공 절연 물병 1000ml (standard in box)",
